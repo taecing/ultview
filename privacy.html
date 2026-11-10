@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보처리방침</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><div><h1>개인정보처리방침</h1><div class="muted">궁극의 이미지 뷰어 (UltView) · 시행일 2026년 11월 10일</div></div></header>
+
+<p>궁극의 이미지 뷰어(이하 "앱")는 사용자의 개인정보를 수집하거나 외부 서버로 보내지 않습니다. 앱에는 개발자가 운영하는 서버가 없으며, 모든 처리는 사용자의 기기 안에서 이루어집니다.</p>
+
+<h2>1. Google Drive에서 받는 정보</h2>
+<p>사용자가 앱에서 Google Drive 연결을 추가하고 로그인하면, 앱은 Google에 <code>https://www.googleapis.com/auth/drive.readonly</code> 권한을 요청합니다. 이 권한으로 앱이 하는 일은 다음뿐입니다.</p>
+<ul>
+<li>사용자가 화면에서 연 폴더의 파일·폴더 이름과 크기 등 목록 정보를 읽어 보여 줍니다.</li>
+<li>사용자가 연 이미지·압축 파일의 내용을 받아 화면에 표시합니다.</li>
+</ul>
+<p>앱은 Drive의 파일을 만들거나 고치거나 지우지 않으며, 받은 데이터를 다른 곳으로 보내거나 광고·분석·AI 학습에 쓰지 않습니다. 이미지는 보기 속도를 위해 기기 안의 임시 캐시에 잠시 저장될 수 있으며, 다른 사람과 공유되지 않습니다.</p>
+
+<h2>2. 로그인 정보 보관</h2>
+<p>로그인 후 Google이 발급한 인증 토큰은 기기의 보안 저장소(Windows 자격 증명, Linux 키링, Android Keystore)에만 저장됩니다. 앱에서 연결을 지우면 토큰도 함께 지워집니다. 언제든지 <a href="https://myaccount.google.com/permissions">Google 계정의 타사 앱 액세스 설정</a>에서 권한을 취소할 수 있습니다.</p>
+
+<h2>3. 다른 네트워크 연결</h2>
+<p>SFTP·FTP·WebDAV 연결 정보(주소, 사용자 이름, 비밀번호)는 사용자가 직접 입력한 것으로, 기기 안에만 저장되고 해당 서버에 접속할 때만 쓰입니다.</p>
+
+<h2>4. Google API 서비스 사용자 데이터 정책 준수</h2>
+<p>앱이 Google API에서 받은 정보를 사용하고 다른 앱으로 전송하는 방식은 제한적 사용(Limited Use) 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+
+<h2>5. 아동</h2>
+<p>앱은 어떤 사용자에게서도 개인정보를 수집하지 않으며, 아동을 대상으로 한 별도의 정보 수집도 없습니다.</p>
+
+<h2>6. 변경 및 문의</h2>
+<p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다. 문의: <a href="mailto:taecing@gmail.com">taecing@gmail.com</a></p>
+
+<hr style="border:0;border-top:1px solid var(--line);margin:40px 0 24px">
+<h2 lang="en">Privacy Policy (English summary)</h2>
+<div lang="en">
+<p>UltView does not collect personal data and has no servers of its own; everything runs on your device. When you add a Google Drive connection, the app requests the <code>drive.readonly</code> scope solely to list the folders you open and display the image/archive files you choose. It never creates, modifies or deletes Drive files, and never transfers Google user data to third parties or uses it for advertising, analytics or AI training. OAuth tokens are kept only in the device's secure storage and are removed when you delete the connection; you can revoke access at any time in your Google Account. UltView's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Contact: taecing@gmail.com</p>
+</div>
+
+<footer><a href="index.html">← 궁극의 이미지 뷰어</a></footer>
+</main>
+</body>
+</html>
